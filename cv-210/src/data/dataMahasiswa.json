@@ -1,0 +1,58 @@
+{
+  "id": 12,
+  "slug": "bayu-adhi-nugroho-L200230210",
+
+  "profile": {
+    "full_name": "Bayu Adhi Nugroho",
+    "nim": "L200230210",
+    "prodi": "Teknik Informatika",
+    "angkatan": "2023",
+    "photo_url": "L200230210.jpg",
+    "headline": "Cyber Security Enthusiast | Learning Ethical Hacking & Network Defense",
+    "short_bio": "Mahasiswa UMS dengan minat mendalam pada Cyber Security, khususnya pada penetration testing dan keamanan jaringan.",
+    "location": "Surakarta, Jawa Tengah",
+    "portfolio_url": ""
+  },
+
+  "skills": [
+    {
+      "id": 1,
+      "name": "Cyber Security",
+      "category": "technical",
+      "level": "beginner",
+      "is_main": true,
+      "years_of_experience": 1,
+      "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/security/security-original.svg"
+    },
+    {
+      "id": 2,
+      "name": "Linux",
+      "category": "technical",
+      "level": "beginner",
+      "is_main": true,
+      "years_of_experience": 1,
+      "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"
+    },
+    {
+      "id": 3,
+      "name": "Networking Basics",
+      "category": "technical",
+      "level": "beginner",
+      "is_main": false,
+      "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg"
+    }
+  ],
+
+  "experiences": [],
+
+  "contact": {
+    "email": "bayuskakaja72@gmail.com",
+    "phone": "0821-1643-0846",
+    "instagram": "https://www.instagram.com/bayymaxx999?igsh=M2Z5aWJncHp5YzN6"
+  },
+
+  "statistics": {
+    "views_count": 0,
+    "profile_complete_percent": 70
+  }
+}
